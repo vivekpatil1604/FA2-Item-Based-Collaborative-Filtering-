@@ -1,0 +1,54 @@
+
+# Item-Based Collaborative Filtering Recommendation System
+
+## Academic Project
+Recommender Systems – FA2  
+M.Tech Artificial Intelligence and Data Science
+
+Name = Vivek Sandeep Patil (126M1K007)
+
+## Research Paper
+Item-Based Collaborative Filtering Recommendation Algorithms (2001)
+
+Authors:
+- Badrul Sarwar
+- George Karypis
+- Joseph Konstan
+- John Riedl
+
+## Project Description
+This project implements an item-based collaborative filtering recommendation system using the MovieLens 100K dataset.
+The system calculates similarities between movies using adjusted cosine similarity and predicts user ratings using the weighted-sum prediction method.
+
+## Technologies Used
+- Python
+- Google Colab
+- NumPy
+- Pandas
+- Matplotlib
+- Scikit-learn
+
+## Dataset
+MovieLens 100K  
+https://grouplens.org/datasets/movielens/100k/
+
+## Implementation
+1. Dataset collection and preprocessing.
+2. Training and testing split.
+3. Adjusted cosine similarity computation.
+4. Weighted-sum rating prediction.
+5. Neighbourhood size experiments.
+6. MAE and RMSE evaluation.
+
+## Experiments
+Neighbourhood sizes:
+- k = 5
+- k = 10
+- k = 20
+- k = 30
+- k = 50
+
+## Author
+Student Name: Vivek Sandeep Patil
+PRN: 126M1K007
+Course: M.Tech AI & DS
